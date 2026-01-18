@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <a href="signup.html">Sign Up</a>
+    <a href="login.html">Login</a>
+
+
+    <link rel="stylesheet" href="style.css"> 
+
+    <title>Password Manager</title>
+    </head>
+<body> 
+  <div class="image">
+    <img src="PassM1.webp" alt="password image">
+  
+    <nav>
+      <div class="logo">Pass-X</div>
+       <ul>
+         <li>home</li>
+        
+        <li>Login</li>
+        <li>Signup
+          </li>
+        </ul>
+    </nav>
+    <div class="cont">
+        <h1>PASSWORD MANAGER</h1>
+        <H2>YOUR PASSWORD <span id="alert">(Copied)</span></H2>
+        
+         <table>
+  <tr>
+    <th>Website Name </th>
+    <th>User Name</th>
+    <th>Password</th>
+    <th>Action</th>
+   </tr>
+ 
+</table>
+
+        <h3>ADD A PASSWORD</h3>
+<form action="/submit" method="post">
+
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" reqired> 
+        <br><br>
+
+        <label for="Password">Password:</label>
+        <input type="text" id="password" name="password" reqired>
+        <br><br>
+       
+        <button class="btn" type="sumbit">submit</button>
+     </form>
+      </div> 
+      </div>
+
+   <script src="action.js"></script>
+</body>
+</html>
